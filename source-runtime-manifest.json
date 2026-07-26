@@ -2,21 +2,21 @@
   "schema": "zulong_source_runtime_release_v1",
   "published": true,
   "channel": "internal-beta",
-  "version": "0.1.0-beta.1",
+  "version": "0.1.0-beta.2",
   "platform": "source-runtime",
   "python": "3.12",
   "native": false,
   "archive_schema": "zulong_source_runtime_beta_v1",
   "archive_counts": {
-    "files": 138,
+    "files": 153,
     "model_weights": 2
   },
   "artifact": {
-    "file_name": "zulong-memory-source-v0.1.0-beta.1.zip",
-    "size_bytes": 72201487,
-    "sha256": "2cb47967f9555ebb8a5d0bdee1753d0d7295e9442a846bab03b15d8c90dbd09e"
+    "file_name": "zulong-memory-source-v0.1.0-beta.2.zip",
+    "size_bytes": 72198871,
+    "sha256": "93e41397f856328551004748bfdbbec03686226be87ec6a1bcafb1e2dbd682a2"
   },
-  "download_base_url": "https://github.com/ji-yuan-tian-gong/zulong_memory_install/releases/download/v0.1.0-beta.1/",
+  "download_base_url": "https://github.com/ji-yuan-tian-gong/zulong_memory_install/releases/download/v0.1.0-beta.2/",
   "notes": [
     "Source-runtime beta; requires Python 3.12 on the target machine.",
     "The archive includes local model assets and installs hash-locked Python dependencies.",
