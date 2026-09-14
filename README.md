@@ -29,6 +29,15 @@ curl -fsSL https://raw.githubusercontent.com/ji-yuan-tian-gong/zulong_memory_ins
 By default this installs the Codex MCP entry. To install all three supported
 hosts, use the commands in [INSTALL.md](INSTALL.md).
 
+## 联系与支持
+
+如需安装协助或进一步了解祖龙记忆，请通过微信二维码联系，或拨打电话：
+**13298914562**。
+
+<p align="center">
+  <img src="assets/wechat-qr.png" alt="微信二维码" width="360">
+</p>
+
 ## Published files
 
 - `latest.json` - release pointer
